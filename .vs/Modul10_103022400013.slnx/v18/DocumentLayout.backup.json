@@ -1,12 +1,89 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\Modul10_103022400013\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75007DF3-4294-BDE3-5234-45FD7593ED9D}|Modul10_103022400013\\Modul10_103022400013.csproj|d:\\modul10_103022400013\\modul10_103022400013\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75007DF3-4294-BDE3-5234-45FD7593ED9D}|Modul10_103022400013\\Modul10_103022400013.csproj|solutionrelative:modul10_103022400013\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75007DF3-4294-BDE3-5234-45FD7593ED9D}|Modul10_103022400013\\Modul10_103022400013.csproj|d:\\modul10_103022400013\\modul10_103022400013\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75007DF3-4294-BDE3-5234-45FD7593ED9D}|Modul10_103022400013\\Modul10_103022400013.csproj|solutionrelative:modul10_103022400013\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75007DF3-4294-BDE3-5234-45FD7593ED9D}|Modul10_103022400013\\Modul10_103022400013.csproj|d:\\modul10_103022400013\\modul10_103022400013\\gamescontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75007DF3-4294-BDE3-5234-45FD7593ED9D}|Modul10_103022400013\\Modul10_103022400013.csproj|solutionrelative:modul10_103022400013\\gamescontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75007DF3-4294-BDE3-5234-45FD7593ED9D}|Modul10_103022400013\\Modul10_103022400013.csproj|d:\\modul10_103022400013\\modul10_103022400013\\modul10_103022400013.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{75007DF3-4294-BDE3-5234-45FD7593ED9D}|Modul10_103022400013\\Modul10_103022400013.csproj|solutionrelative:modul10_103022400013\\modul10_103022400013.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GamesControl.cs",
+              "DocumentMoniker": "D:\\Modul10_103022400013\\Modul10_103022400013\\GamesControl.cs",
+              "RelativeDocumentMoniker": "Modul10_103022400013\\GamesControl.cs",
+              "ToolTip": "D:\\Modul10_103022400013\\Modul10_103022400013\\GamesControl.cs",
+              "RelativeToolTip": "Modul10_103022400013\\GamesControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAADmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T07:14:58.2Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class.cs",
+              "DocumentMoniker": "D:\\Modul10_103022400013\\Modul10_103022400013\\Class.cs",
+              "RelativeDocumentMoniker": "Modul10_103022400013\\Class.cs",
+              "ToolTip": "D:\\Modul10_103022400013\\Modul10_103022400013\\Class.cs",
+              "RelativeToolTip": "Modul10_103022400013\\Class.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T07:24:23.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Modul10_103022400013\\Modul10_103022400013\\Program.cs",
+              "RelativeDocumentMoniker": "Modul10_103022400013\\Program.cs",
+              "ToolTip": "D:\\Modul10_103022400013\\Modul10_103022400013\\Program.cs",
+              "RelativeToolTip": "Modul10_103022400013\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-09T06:57:37.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Modul10_103022400013.http",
+              "DocumentMoniker": "D:\\Modul10_103022400013\\Modul10_103022400013\\Modul10_103022400013.http",
+              "RelativeDocumentMoniker": "Modul10_103022400013\\Modul10_103022400013.http",
+              "ToolTip": "D:\\Modul10_103022400013\\Modul10_103022400013\\Modul10_103022400013.http",
+              "RelativeToolTip": "Modul10_103022400013\\Modul10_103022400013.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-05-09T06:57:31.773Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }
